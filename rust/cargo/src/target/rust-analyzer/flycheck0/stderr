@@ -1,0 +1,54 @@
+   0.003519250s  INFO prepare_target{force=false package_id=cargo v0.1.0 (/Users/ryu.aizawa/Repo/programming_languages/rust/cargo) target="cargo"}: cargo::core::compiler::fingerprint: fingerprint error for cargo v0.1.0 (/Users/ryu.aizawa/Repo/programming_languages/rust/cargo)/Check { test: false }/TargetInner { name: "cargo", doc: true, ..: with_path("/Users/ryu.aizawa/Repo/programming_languages/rust/cargo/src/main.rs", Edition2024) }
+   0.003532666s  INFO prepare_target{force=false package_id=cargo v0.1.0 (/Users/ryu.aizawa/Repo/programming_languages/rust/cargo) target="cargo"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/ryu.aizawa/Repo/programming_languages/rust/cargo/target/debug/.fingerprint/cargo-3e5d6a03fb8c97c7/bin-cargo`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: std::backtrace::Backtrace::capture
+   2: <E as anyhow::context::ext::StdError>::ext_context
+   3: cargo_util::paths::read
+   4: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   5: cargo::core::compiler::fingerprint::prepare_target
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::build_runner::BuildRunner::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: cargo::cli::Exec::exec
+  13: cargo::cli::main
+  14: cargo::main
+  15: std::sys::backtrace::__rust_begin_short_backtrace
+  16: std::rt::lang_start::{{closure}}
+  17: std::rt::lang_start_internal
+  18: _main
+   0.020330000s  INFO prepare_target{force=false package_id=cargo v0.1.0 (/Users/ryu.aizawa/Repo/programming_languages/rust/cargo) target="cargo"}: cargo::core::compiler::fingerprint: fingerprint error for cargo v0.1.0 (/Users/ryu.aizawa/Repo/programming_languages/rust/cargo)/Check { test: true }/TargetInner { name: "cargo", doc: true, ..: with_path("/Users/ryu.aizawa/Repo/programming_languages/rust/cargo/src/main.rs", Edition2024) }
+   0.020340583s  INFO prepare_target{force=false package_id=cargo v0.1.0 (/Users/ryu.aizawa/Repo/programming_languages/rust/cargo) target="cargo"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/ryu.aizawa/Repo/programming_languages/rust/cargo/target/debug/.fingerprint/cargo-4a6245b0a2027187/test-bin-cargo`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: std::backtrace::Backtrace::capture
+   2: <E as anyhow::context::ext::StdError>::ext_context
+   3: cargo_util::paths::read
+   4: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   5: cargo::core::compiler::fingerprint::prepare_target
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::build_runner::BuildRunner::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: cargo::cli::Exec::exec
+  13: cargo::cli::main
+  14: cargo::main
+  15: std::sys::backtrace::__rust_begin_short_backtrace
+  16: std::rt::lang_start::{{closure}}
+  17: std::rt::lang_start_internal
+  18: _main
+    Checking cargo v0.1.0 (/Users/ryu.aizawa/Repo/programming_languages/rust/cargo)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
